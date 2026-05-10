@@ -1,0 +1,14 @@
+/cache/*
+!/cache/.htaccess
+!/cache/index.htm
+
+/files/*
+!/files/.htaccess
+!/files/index.htm
+
+/store/*
+!/store/index.htm
+
+/config.php
+/vendor/
+node_modules/ 
